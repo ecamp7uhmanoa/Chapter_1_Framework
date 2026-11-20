@@ -1,0 +1,16 @@
+species_name,gbif_status,n_records,n_countries_with_records,country_only_fallback,polygon_built
+Digitaria exilis,ACCEPTED,1722,12,FALSE,TRUE
+Vigna subterranea,ACCEPTED,1528,5,FALSE,TRUE
+Ensete ventricosum,ACCEPTED,376,12,FALSE,TRUE
+Gynandropsis gynandra,ACCEPTED,2631,57,FALSE,TRUE
+Adansonia digitata,ACCEPTED,4735,31,FALSE,TRUE
+Fagopyrum tataricum,ACCEPTED,698,1,FALSE,TRUE
+Dioscorea alata,ACCEPTED,521,12,FALSE,TRUE
+Vigna umbellata,ACCEPTED,649,16,FALSE,TRUE
+Artocarpus altilis,ACCEPTED,116,4,FALSE,TRUE
+Chenopodium pallidicaule,ACCEPTED,58,3,FALSE,TRUE
+Lupinus mutabilis,ACCEPTED,481,4,FALSE,TRUE
+Amaranthus cruentus,ACCEPTED,310,4,FALSE,TRUE
+Smallanthus sonchifolius,ACCEPTED,187,4,FALSE,TRUE
+Silphium integrifolium,ACCEPTED,4999,2,FALSE,TRUE
+Thlaspi arvense,ACCEPTED,2665,29,FALSE,TRUE
